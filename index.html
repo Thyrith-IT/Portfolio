@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of An Sothyrith — developer, creator, and problem solver."
+    />
+    <title>An Sothyrith | Portfolio</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#top">AS</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>An Sothyrith</h1>
+          <p class="hero-tagline">
+            I build thoughtful digital experiences — from clean interfaces to
+            reliable code.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of An Sothyrith"
+              width="420"
+              height="520"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="section-label">01 — About</div>
+        <div class="about-grid">
+          <h2>Building things that matter</h2>
+          <div class="about-text">
+            <p>
+              I'm <strong>An Sothyrith</strong>, passionate about turning ideas
+              into polished products. I care about clarity, performance, and
+              details that make everyday tools feel effortless.
+            </p>
+            <p>
+              Whether it's a web app, a landing page, or automation that saves
+              time — I focus on work that's useful, maintainable, and built to
+              last.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills">
+        <div class="section-label">02 — Skills</div>
+        <h2>What I work with</h2>
+        <ul class="skill-list">
+          <li>
+            <span class="skill-name">Frontend</span>
+            <span class="skill-detail">HTML, CSS, JavaScript</span>
+          </li>
+          <li>
+            <span class="skill-name">Backend</span>
+            <span class="skill-detail">Node.js, APIs, databases</span>
+          </li>
+          <li>
+            <span class="skill-name">Design</span>
+            <span class="skill-detail">UI layout, responsive design, UX</span>
+          </li>
+          <li>
+            <span class="skill-name">Tools</span>
+            <span class="skill-detail">Git, VS Code, Cursor, Figma</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projects" class="section projects">
+        <div class="section-label">03 — Projects</div>
+        <h2>Selected work</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-num">01</span>
+            <h3>Personal Portfolio</h3>
+            <p>
+              A responsive showcase site with modern typography and smooth
+              interactions — this page you're viewing now.
+            </p>
+            <span class="project-tags">HTML · CSS · JS</span>
+          </article>
+          <a class="project-card project-card-link" href="love.html">
+            <span class="project-num">02</span>
+            <h3>Love Game</h3>
+            <p>
+              A fun interactive page — try clicking "No" and see what happens.
+            </p>
+            <span class="project-tags">HTML · CSS · JS · Play →</span>
+          </a>
+          <article class="project-card">
+            <span class="project-num">03</span>
+            <h3>Another highlight</h3>
+            <p>
+              Showcase coursework, freelance work, or open-source contributions
+              you're proud of.
+            </p>
+            <span class="project-tags">Edit me</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="section-label">04 — Contact</div>
+        <div class="contact-inner">
+          <h2>Let's connect</h2>
+          <p>
+            Open to collaborations, freelance projects, and interesting
+            conversations. Reach out anytime.
+          </p>
+          <a
+            class="contact-email"
+            href="https://t.me/Thyrith1234"
+            target="_blank"
+            rel="noopener noreferrer"
+            >@Thyrith1234</a
+          >
+          <div class="social-links">
+            <a
+              href="https://t.me/Thyrith1234"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Telegram"
+              >Telegram</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> An Sothyrith. Crafted with care.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>

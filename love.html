@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Game ❤️</title>
+
+<style>
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        overflow: hidden;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        color: white;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    .button {
+        display: flex;
+        gap: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    #yesbtn {
+        background-color: #28a745;
+        color: white;
+    }
+
+    #nobtn {
+        background-color: #dc3545;
+        color: white;
+        position: relative;
+    }
+
+    .confetti {
+        position: fixed;
+        width: 10px;
+        height: 10px;
+        background-color: red;
+        top: 0;
+        animation: fall 3s linear infinite;
+    }
+
+    @keyframes fall {
+        to {
+            transform: translateY(100vh) rotate(360deg);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<p style="position:fixed;top:12px;left:12px;margin:0;z-index:10;">
+  <a href="index.html" style="color:white;font-weight:bold;text-decoration:none;background:rgba(0,0,0,0.2);padding:8px 14px;border-radius:8px;">← Portfolio</a>
+</p>
+
+<h1 id="question">Do you love me? 😏</h1>
+
+<div class="button">
+    <button id="yesbtn">Yes ❤️</button>
+    <button id="nobtn">No 😈</button>
+</div>
+
+<script>
+    const nobtn = document.querySelector("#nobtn");
+    const yesbtn = document.querySelector("#yesbtn");
+    const question = document.querySelector("#question");
+
+    const messages = [
+        "Are you sure? 😢",
+        "Think again! 😭",
+        "Don't do this 💔",
+        "I will cry 😭",
+        "Please say yes ❤️",
+        "Last chance 😤"
+    ];
+
+    let msgIndex = 0;
+
+    nobtn.addEventListener("mouseover", (e) => {
+        const padding = 20;
+        const x = window.innerWidth - nobtn.offsetWidth - padding;
+        const y = window.innerHeight - nobtn.offsetHeight - padding;
+
+        let newX, newY;
+
+        do {
+            newX = Math.random() * x;
+            newY = Math.random() * y;
+        } while ((newX - e.clientX) ** 2 + (newY - e.clientY) ** 2 < 120 * 120);
+
+        nobtn.style.position = "fixed";
+        nobtn.style.left = newX + "px";
+        nobtn.style.top = newY + "px";
+
+        question.textContent = messages[msgIndex % messages.length];
+        msgIndex++;
+    });
+
+    yesbtn.addEventListener("click", () => {
+        question.textContent = "I knew it! 😍❤️";
+        document.body.innerHTML += "<h2 style='color:white'>Love you forever 💖</h2>";
+        createConfetti();
+    });
+
+    function createConfetti() {
+        for (let i = 0; i < 100; i++) {
+            const confetti = document.createElement("div");
+            confetti.classList.add("confetti");
+            confetti.style.left = Math.random() * 100 + "vw";
+            confetti.style.backgroundColor = randomColor();
+            confetti.style.animationDuration = (Math.random() * 2 + 2) + "s";
+            document.body.appendChild(confetti);
+        }
+    }
+
+    function randomColor() {
+        const colors = ["#ff0", "#0ff", "#f0f", "#0f0", "#f00", "#00f"];
+        return colors[Math.floor(Math.random() * colors.length)];
+    }
+</script>
+
+</body>
+</html>
